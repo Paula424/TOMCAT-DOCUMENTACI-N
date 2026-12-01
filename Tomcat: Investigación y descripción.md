@@ -76,6 +76,123 @@ http://localhost:8080
   <img width="1197" height="592" alt="ComprobarJavaUbuntu16" src="https://github.com/user-attachments/assets/c9949810-ff54-47ff-8a88-2e81f0f31540" />
 
 
+##Investiga y describe brevemente los siguientes elementos de Tomcat:
+
+* **Catalina**
+
+  Catalina es el contenedor de _servlets_ (motor principal) de _Apache Tomcat_. Ejecuta aplicaciones web basadas en _Java_ implementando las especificaciones de _Servlet y Pages_ (Java EE / Jakarta EE).
+
+  * Para comprobar y ver Catalina en nuestra máquina virtual.
+      ```
+        ls -lt /usr/share/tomcat10/lib/catalina.jar
+      ```
+      <img width="722" height="34" alt="CatalinaTomcat1" src="https://github.com/user-attachments/assets/e622a053-3017-4f68-b300-8e61b0328d2b" />
+      <img width="1132" height="47" alt="CatalinaTomCat2" src="https://github.com/user-attachments/assets/2b13fceb-7dbf-431c-b62e-6ada69480a37" />
+
+      ```
+        sudo grep -nE '<Server|<Service|<Engine|<Host|<Context' etc/tomcat10/server.xml
+      ```
+      
+      <img width="1062" height="31" alt="CatalinaTomCat3" src="https://github.com/user-attachments/assets/34ea79ed-4242-4838-bb3b-0e7452e3dac8" />
+      <img width="743" height="133" alt="CatalinaTomCat4" src="https://github.com/user-attachments/assets/e199a861-5dd3-4a10-9d51-cfd2ba9e2415" />
+
+
+* **Coyote**
+
+  Coyote es el componente conector de _Apache Tomcat_ que gestiona las conexiones de red entrantes y salientes, traduciendo los protocolos de red para que el contenedor de _servlets_ (_Catalina_) pueda procesar las peticiones.
+
+  * Para comprobar y ver Coyote en nuestra máquina virtual.
+
+    ```
+      ls -lh /usr/share/tomcat10/lib/tomcat-coyote.jar
+    ```
+    <img width="1181" height="51" alt="CoyoteTomCat1" src="https://github.com/user-attachments/assets/ad7ff467-5478-4818-badf-8793fc4ca12f" />
+
+    ```
+      sudo grep -n Connector /etc/tomcat10/server.xml
+    ```
+    <img width="754" height="35" alt="CoyoteTomCat2" src="https://github.com/user-attachments/assets/afd992e3-9d8c-4d92-921a-234188964846" />
+    <img width="868" height="306" alt="CoyoteTomCat3" src="https://github.com/user-attachments/assets/85dafd29-3a53-44eb-92ba-4092159e767e" />
+
+    ```
+      sudo ss -ltnp | grep 8080
+    ```
+    <img width="527" height="34" alt="CoyoteTomCat4" src="https://github.com/user-attachments/assets/a954800e-cb7d-495e-8b12-b4b26d372f4e" />
+    <img width="993" height="61" alt="CoyoteTomCat5" src="https://github.com/user-attachments/assets/27ae9a92-2794-4a52-8a5a-a738adf34b3b" />
+
+
+* **Jasper**
+
+  Jasper es el motor _JSP (JavaServer Pages)_ integrado en _Apache Tomcat_ que convierte las páginas _JSP_ en _servlets_ de _Java_ para que el contenedor pueda ejecutarlas. En la práctica, el término también suele aparecer al desplegar _JasperReports Server_ sobre _Tomcat_.
+
+   * Para comprobar y ver _Jasper_ en nuestra máquina virtual.
+
+     ```
+       ls -lh /usr/share/tomcat10/lib/jasper.jar
+     ```
+     <img width="691" height="43" alt="JasperTomCat1" src="https://github.com/user-attachments/assets/90a755b8-a9c0-4e00-80ab-e1289f513982" />
+     <img width="1100" height="52" alt="JasperTomCat2" src="https://github.com/user-attachments/assets/9b759036-55bb-4556-a16e-c243885d4296" />
+
+     ```
+       ls /usr/share/tomcat10/lib | grep -E 'jasper|ecj'
+     ```
+     <img width="756" height="66" alt="JasperTomcat3ç" src="https://github.com/user-attachments/assets/bf9b8144-3b9d-4b07-9a8f-f8a04ce85bca" />
+
+     ```
+       sudo mkdir -p /var/lib/tomcat10/webapps/prueba-jsp
+     ```
+     <img width="835" height="27" alt="JasperTomcat5" src="https://github.com/user-attachments/assets/640c6bd4-ccbd-459c-abba-f567b806a6b8" />
+     <img width="789" height="52" alt="JasperTomcat7" src="https://github.com/user-attachments/assets/c5916253-7a3b-4267-bcfe-6a14863734d1" />
+
+     ```
+       sudo nano -p /var/lib/tomcat10/webapps/prueba-jsp/index.jsp
+     ```
+     <img width="871" height="51" alt="JasperTomcat3" src="https://github.com/user-attachments/assets/55ec10de-9589-4afe-871b-cc975cd707f2" />
+     <img width="1034" height="363" alt="JasperTomcat4" src="https://github.com/user-attachments/assets/1f4d3b6c-d3ff-4e89-9e74-5f622f0c038d" />
+
+     ```
+       sudo systemctl restart tomcat10
+     ```
+     <img width="606" height="35" alt="JasperTomcat6" src="https://github.com/user-attachments/assets/86c4fdc5-1b2e-4c2c-87c7-de7b83cc9ab6" />
+     <img width="605" height="295" alt="JasperTomcat8" src="https://github.com/user-attachments/assets/00a3ffa2-3db3-4b0a-aa0f-70ffe7580361" />
+
+
+
+
+     
+
+
+
+     
+
+     
+
+     
+     
+
+
+    
+
+    
+
+
+    
+    
+
+
+    
+    
+  
+
+      
+
+
+      
+
+
+  
+
+
 
   
 
