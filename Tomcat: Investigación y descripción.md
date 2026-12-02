@@ -157,6 +157,40 @@ http://localhost:8080
      <img width="605" height="295" alt="JasperTomcat8" src="https://github.com/user-attachments/assets/00a3ffa2-3db3-4b0a-aa0f-70ffe7580361" />
 
 
+* **Manager y Host Manager**
+  
+  En _Apache Tomcat_, Manager (_/manager_) gestiona las aplicaciones web desplegadas en el servidor y Host Manager (_/host-manager_) administra los virtual hosts (dominios o entornos virtuales).
+
+   * Para comprobar y ver _Manager y Host Manager_ en nuestra máquina virtual.
+
+     ```
+       ls -l /var/lib/tomcat10/webapps
+     ```
+      <img width="604" height="45" alt="ManagerHostManager1" src="https://github.com/user-attachments/assets/4c357266-dad7-4b91-a34b-0166b3d11fef" />
+      <img width="564" height="140" alt="ManagerHostManager2" src="https://github.com/user-attachments/assets/b49585bd-a8d6-467d-9280-429321464e83" />
+
+
+* **Estructura básica de directorios (bin, conf, webapps, lib, logs)**
+
+  La estructura básica de directorios de Apache Tomcat separa los ejecutables, la configuración, las librerías, los registros y las aplicaciones desplegadas:
+  
+  * **bin/**: contiene los scripts y binarios para iniciar, detener y administrar el servidor (por ejemplo, _startup.sh / startup.bat, shutdown.sh / shutdown.bat y catalina.sh / catalina.bat_).
+    
+  * **conf/**: almacena los archivos de configuración global en formato XML, como server.xml (puertos, conectores y estructura del servidor), _web.xml_ (configuración base de aplicaciones web) y _tomcat-users.xml_ (usuarios y roles).
+    
+  * **webapps/**: es el directorio por defecto donde se colocan y despliegan las aplicaciones web (carpetas de proyecto o archivos .war) para que Tomcat las sirva automáticamente.
+    
+  * **lib/**: guarda los archivos _.jar_ compartidos por el propio servidor Tomcat y por todas las aplicaciones web desplegadas en él (como _drivers JDBC_ o librerías comunes).
+    
+  * **logs/**: registra los archivos de salida y diagnóstico del servidor y de las aplicaciones (como _catalina.out_, _localhost_ y registros de acceso o errores).
+
+
+
+ 
+     
+
+  
+
 
 
      
