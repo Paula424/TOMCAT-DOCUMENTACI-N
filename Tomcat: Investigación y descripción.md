@@ -186,6 +186,74 @@ http://localhost:8080
 
 
 
+  * Para comprobar y ver _Estructura básica de directorios (bin, conf, webapps, lib, logs)_ en nuestra máquina virtual.
+
+    ```
+      ls -ld /usr/share/tomcat10/bin
+    ```
+      <img width="589" height="43" alt="EstructuraBasicaDirectorios1" src="https://github.com/user-attachments/assets/75bc604b-0aee-435a-8da5-7e6327883e02" />
+      <img width="662" height="42" alt="EstructuraBasicaDirectorios2" src="https://github.com/user-attachments/assets/5aa82b25-5ae0-4548-bf2a-eed60ebe82cc" />
+
+    ```
+      ls -ld /etc/tomct10/
+    ```
+      <img width="489" height="35" alt="EstructuraBasicaDirectorios3" src="https://github.com/user-attachments/assets/092c69e2-fb45-41a3-917d-b67cbd914334" />
+      <img width="590" height="46" alt="EstructuraBasicaDirectorios4" src="https://github.com/user-attachments/assets/613e1d5b-1574-40a7-9618-ca9476a28e0c" />
+
+    ```
+      ls -ls /var/lib/tomcat10/webapps
+    ```
+      <img width="576" height="90" alt="EstructuraBasicaDirectorios5" src="https://github.com/user-attachments/assets/51d2087d-f052-42fa-a02f-c1daf7685de8" />
+
+    ```
+      ls -ld /usr/share/tomcat10/lib
+    ```
+      <img width="704" height="52" alt="EstructuraBasicaDirectorios6" src="https://github.com/user-attachments/assets/d9978f4a-a92f-432f-b519-a7922fe3e525" />
+
+    ```
+      ls -ls /var/log/tomcat10
+    ```
+      <img width="587" height="47" alt="EstructuraBasicaDirectorios7" src="https://github.com/user-attachments/assets/5e7e3a78-0322-417d-ba6f-a5f321a2ba76" />
+      
+    ```
+      ls /etc/tomcat10
+    ```
+      <img width="918" height="66" alt="EstructuraBasicaDirectorios8" src="https://github.com/user-attachments/assets/39640f2a-2e11-4159-901d-7b2c88db9752" />
+
+      
+    ```
+      ls /var/lib/tomcat10/webapps
+    ```
+      <img width="586" height="47" alt="EstructuraBasicaDirectorios9" src="https://github.com/user-attachments/assets/5358877b-83c9-4ed1-b03c-18d6c838da53" />
+      
+
+    ```
+      ls /usr/share/tomcat10/lib | head -20
+    ```
+      <img width="647" height="461" alt="EstructuraBasicaDirectorios10" src="https://github.com/user-attachments/assets/de37e1fa-69f0-4736-a0a3-816cb8ffc870" />
+
+
+    ```
+      sudo ls -lh /var/log/tomcat10
+    ```
+      <img width="573" height="30" alt="EstructuraBasicaDirectorios11" src="https://github.com/user-attachments/assets/e655ff33-e7db-4e94-bf11-3381891de8b7" />
+      <img width="776" height="112" alt="EstructuraBasicaDirectorios12" src="https://github.com/user-attachments/assets/628259c5-1620-4757-bba7-d8e57da13ab2" />
+
+
+* **Flujo interno de funcionamiento: recepción de peticiones, contenedores, despliegue de aplicaciones**
+  
+
+      
+
+
+
+
+
+
+
+
+
+
  
      
 
