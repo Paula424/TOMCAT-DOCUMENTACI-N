@@ -123,7 +123,7 @@ http://localhost:8080
 
 * **Jasper**
 
-  Jasper es el motor _JSP (JavaServer Pages)_ integrado en _Apache Tomcat_ que convierte las páginas _JSP_ en _servlets_ de _Java_ para que el contenedor pueda ejecutarlas. En la práctica, el término también suele aparecer al desplegar _JasperReports Server_ sobre _Tomcat_.
+  Jasper es el motor _JSP (JavaServer Pages)_ integrado en _Apache Tomcat_ que convierte las páginas _JSP_ en _servlets_ de _Java_ para que el contenedor pueda ejecutarlas.
 
    * Para comprobar y ver _Jasper_ en nuestra máquina virtual.
 
@@ -271,6 +271,34 @@ http://localhost:8080
     ``` 
     <img width="713" height="28" alt="FlujoInternofuncionamiento7" src="https://github.com/user-attachments/assets/ed435a98-924f-49c8-99f7-c8f9fdf77aa2" />
     <img width="1203" height="657" alt="FlujoInternoFuncionamiento8" src="https://github.com/user-attachments/assets/4973ed46-69f3-4586-84cf-4a93fd047514" />
+
+
+## **Resumen Final**
+_Escribe un resumen de 5–10 líneas explicando para qué sirve cada componente y dónde se ubica en el sistema._
+
+Apache Tomcat está formado por diferentes componentes que trabajan juntos para ejecutar aplicaciones web Java.
+
+* **Catalina**: es el contenedor principal que gestiona las aplicaciones web y se encuentra en _/usr/share/tomcat10/lib/catalina.jar_.
+
+* **Coyote**: recibe las peticiones HTTP de los navegadores y se encuentra en _/usr/share/tomcat10/lib/tomcat-coyote.jar_.
+
+* **Jasper**: procesa las páginas JSP y se encuentra en _/usr/share/tomcat10/lib/jasper.jar_.
+
+* **Manager y Host Manager**: permiten administrar las aplicaciones y los hosts virtuales, y se encuentran disponibles dentro de las aplicaciones web de Tomcat.
+
+* **bin**: contiene los ejecutables y scripts del servidor.
+
+* **conf**: almacena los archivos de configuración, como _server.xml_, en _/etc/tomcat10_.
+
+* **webapps**: contiene las aplicaciones web en _/var/lib/tomcat10/webapps_.
+
+* **lib**: almacena las bibliotecas Java en _/usr/share/tomcat10/lib_.
+
+* **logs**: guarda los registros y errores del servidor en _/var/log/tomcat10_.
+
+El funcionamiento comienza cuando Coyote recibe una petición, Catalina la gestiona mediante sus contenedores y la aplicación correspondiente la procesa para devolver una respuesta al navegador.
+
+
 
     
 
