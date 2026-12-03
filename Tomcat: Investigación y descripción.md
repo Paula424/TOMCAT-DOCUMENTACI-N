@@ -241,6 +241,43 @@ http://localhost:8080
 
 
 * **Flujo interno de funcionamiento: recepción de peticiones, contenedores, despliegue de aplicaciones**
+
+  El funcionamiento interno de _Apache Tomcat_ se basa en una arquitectura jerárquica de componentes anidados (definidos en _server.xml_) que procesan las peticiones _HTTP_ y gestionan el ciclo de vida de las aplicaciones web _Java_.
+
+  ```
+    sudo grep -nE '<Server|<Servicio|<Engine|<Host|<Context|<Connector' /etc/tomcat10/server.xml
+  ```
+    <img width="1168" height="36" alt="FlujoInternoFuncionamiento1" src="https://github.com/user-attachments/assets/ce1d88c6-6d28-4f8b-831e-bb889b8b4ed2" />
+    <img width="1181" height="222" alt="FlujoInternoFuncionamiento2" src="https://github.com/user-attachments/assets/3342eff9-96f8-42bb-aca8-5937a7f6824c" />
+
+  ```
+    curl -I http://localhost:8080/prueba-jsp/
+  ```
+    <img width="665" height="35" alt="FlujoInternoFuncionamiento3" src="https://github.com/user-attachments/assets/9c99f8e2-a2a9-45cd-bec2-f06f2bc688dd" />
+
+  ```
+    sudo tail -20 /var/log/tomcat10/catalina.out
+  ```
+    <img width="716" height="50" alt="FlujoInternoFuncionamiento4" src="https://github.com/user-attachments/assets/7cff8ab9-6ac5-4260-a415-3cb98c6f22da" />
+    <img width="1203" height="647" alt="FlujoInternoFuncionamiento5" src="https://github.com/user-attachments/assets/dec0c2b7-eaf2-439e-9743-24332a6e81ce" />
+
+    ```
+      sudo ls -lt /var/log/tomcat10
+    ```
+    <img width="544" height="26" alt="FlujoInternoFuncionamiento6" src="https://github.com/user-attachments/assets/fdf487e5-6aa8-4cfb-8b83-d22eccd31b8b" />
+
+    ```
+      sudo journalctl -u tomcat10 -n 20 --no-pager
+    ``` 
+    <img width="713" height="28" alt="FlujoInternofuncionamiento7" src="https://github.com/user-attachments/assets/ed435a98-924f-49c8-99f7-c8f9fdf77aa2" />
+    <img width="1203" height="657" alt="FlujoInternoFuncionamiento8" src="https://github.com/user-attachments/assets/4973ed46-69f3-4586-84cf-4a93fd047514" />
+
+    
+
+
+
+
+  
   
 
       
