@@ -30,7 +30,7 @@
   Y si existe.
 
   ```
-    ls -lh /etc/tomcat10/tomcat-users.xmlç
+    ls -lh /etc/tomcat10/tomcat-users.xml
   ```
   <img width="633" height="34" alt="LocalizarArchivosDeConfig5" src="https://github.com/user-attachments/assets/394e8b93-55cd-49f5-8386-53d19c453b9c" />
   <img width="639" height="45" alt="LocalizarArchivosDeConfig6" src="https://github.com/user-attachments/assets/35582430-2ae1-4b24-a91a-a41ee6472527" />
