@@ -41,5 +41,42 @@ Y luego comprobamos que efectivamente tenemos descargado y creado nuestro archiv
 
 ## **Despliega el WAR en la carpeta webapps.**
 
+Ahora lo que haremos es copiar el archivo .war a la carpeta webapps para que funcione en Tomcat la aplicación.
 
+```
+  sudo cp ~/mi-aplicacion.war /var/lib/tomcat10/webapps/
+```
+<img width="792" height="47" alt="WarTomcat1" src="https://github.com/user-attachments/assets/34aa247d-b8c6-4afd-98fd-93f64e035e4d" />
+<img width="902" height="68" alt="WarTomcat2" src="https://github.com/user-attachments/assets/65105ead-a779-4cd9-991b-e273fdbabcff" />
+
+
+Y ahora comprobamos que se ha copiado nuestro archivo .war en neustra carpeta webapps.
+
+```
+  ls -lh /var/lib/tomcat10/webapps/
+```
+<img width="637" height="159" alt="WarTomcat3" src="https://github.com/user-attachments/assets/85b0b571-81c7-4e9e-bcc7-23eff680d6fc" />
+
+
+
+## **Observa el despliegue automático y describe los pasos que realiza Tomcat internamente.**
+
+
+
+
+## **Accede a la aplicación.**
+
+Y por ultimo para mostrar nuestra aplicación, y comprobar que efectivamente está todod bien, haremos lo siguiente, primero nos metemos al navegador y ponemos etso:
+
+```
+  http://localhost:8080/mi-aplicacion/
+```
+<img width="620" height="150" alt="App1" src="https://github.com/user-attachments/assets/556ccec1-95a6-48c9-a8f3-9368297e07a0" />
+
+Y efectivamnete nos funciona.
+
+<img width="1079" height="286" alt="App2" src="https://github.com/user-attachments/assets/8207bf66-15e9-4f0c-85c7-ba23662ad776" />
+
+
+  
   
