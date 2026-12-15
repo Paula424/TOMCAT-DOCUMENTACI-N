@@ -46,7 +46,7 @@ Con estos dos módulos conseguimos que _Apache_ pueda actuar como intermediario 
 
 
 
-y ahora por ultimo, activaremos el archivo que acabamos de crear para activar la configuración puesta en el.
+Y ahora por ultimo, activaremos el archivo que acabamos de crear para activar la configuración puesta en el.
 
 ```
   sudo a2ensite tomcat-proxy
