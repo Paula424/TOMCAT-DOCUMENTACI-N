@@ -39,6 +39,12 @@ Ahora crearemos un archivo de configuración para conectar _Apache_ y _Tomcat_.
 <img width="918" height="65" alt="configReserveProxy1" src="https://github.com/user-attachments/assets/cb23ee14-c1b1-41c3-910e-06d0a92f7937" />
 <img width="925" height="285" alt="configReserveProxy2" src="https://github.com/user-attachments/assets/20a3aa33-5fea-41f9-ad72-8d5ccd3d4811" />
 
+Con estos dos módulos conseguimos que _Apache_ pueda actuar como intermediario entre el navegador y _Tomcat_.
+
+* **proxy**: permite que _Apache_ funcione como _servidor proxy_.
+* **proxy_http**: permite que _Apache_ envíe peticiones _HTTP_ a _Tomcat_.
+
+
 
 y ahora por ultimo, activaremos el archivo que acabamos de crear para activar la configuración puesta en el.
 
