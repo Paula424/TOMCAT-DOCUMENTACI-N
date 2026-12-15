@@ -65,14 +65,19 @@ Ya teniendo eso ahora comprobaremos que Apache y Tomcat nos funcionen.
 
 Comprobamos el status, el estado de dcada uno. 
 
-* _Tomcat_.
+
+
+* **_Tomcat_**.
   
   ```
     sudo systemctl status tomcat10
   ```
   <img width="680" height="535" alt="comprobarApacheYTomcat1" src="https://github.com/user-attachments/assets/bd2241b6-f529-46d3-ba2e-9164b9381c5b" />
 
-* _Apache_.
+
+
+
+* **_Apache_**.
 
   ```
     sudo systemctl status apache2
