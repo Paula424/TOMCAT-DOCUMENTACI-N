@@ -53,6 +53,11 @@ Y ahora por ultimo, activaremos el archivo que acabamos de crear para activar la
 ```
 <img width="673" height="112" alt="activarConfig1" src="https://github.com/user-attachments/assets/f30dc4c6-a55b-466f-b34b-ecabd60f77c0" />
 
+En este archivo configuramos el _Reverse Proxy_ para que _Apache_ redirija las peticiones que recibe de nuestra aplicación hacia _Tomcat_.
+
+Utilizamos **ProxyPass** para enviar las peticiones a _Tomcat_ y **ProxyPassReverse** para gestionar las respuestas que devuelve.
+
+
 Comprobamos también que la configuración de _Apache_ no tiene errores.
 
 ```
@@ -110,5 +115,13 @@ Y para comprobar que funciona, tambien lo podemos comprobar desde la terminal, y
 ```
 <img width="898" height="197" alt="accederAAppWebApache3" src="https://github.com/user-attachments/assets/aaed7d97-e5b7-475e-bb80-4a3f1590b21c" />
 
+
+## **Conclusión**
+
+Con esta práctica hemos conseguido integrar _Apache_ y _Tomcat_ mediante un _Reverse Proxy_.
+
+_Apache_ recibe las peticiones del navegador a través del puerto 80 y las redirige a _Tomcat_, que es el encargado de ejecutar nuestra aplicación web.
+
+Finalmente, hemos comprobado que la aplicación funciona correctamente accediendo a ella mediante _Apache_, sin necesidad de indicar el puerto _8080_.
 
 
