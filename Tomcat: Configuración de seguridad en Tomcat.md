@@ -20,7 +20,7 @@ Primero comprbamos que Tomcat está instalado y que funciona, y como hemos hecho
 Instale el Panel mnanager que es necesario para el panel de administración de tomcat.
 
 ```
-  sudo apt install tomcat-admin -y
+  sudo apt install tomcat10-admin -y
 ```
 <img width="728" height="63" alt="instalarPanelManager1" src="https://github.com/user-attachments/assets/85cb56db-784b-461c-83ac-fd996994bc65" />
 <img width="839" height="172" alt="instalarPanelManager2" src="https://github.com/user-attachments/assets/5b6adea2-45e9-4043-bc2f-75b8617dae3c" />
@@ -57,7 +57,7 @@ Lo iba a comprobar cómo siempre en el firefox de mi máquina virtual, pero me e
 Primero lo comprobé sin credenciales, mediante este comando, y si salía 401, es que funciona perfectamente.
 
 ```
-  curl -I http://localhost:80808/manager/html
+  curl -I http://localhost:8080/manager/html
 ```
 <img width="818" height="243" alt="comprobarWeb" src="https://github.com/user-attachments/assets/ec6db3a9-6281-4046-9ae1-9c0dce88946d" />
 
