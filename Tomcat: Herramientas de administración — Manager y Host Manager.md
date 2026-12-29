@@ -48,7 +48,7 @@ Después de guardar los cambios, he reiniciado Tomcat
 
 ### **Acceso a Tomcat Manager**
 
-omcat Manager es una herramienta que permite administrar las aplicaciones web desplegadas en el servidor.
+Tomcat Manager es una herramienta que permite administrar las aplicaciones web desplegadas en el servidor.
 
 Su dirección de acceso es:
 
@@ -116,6 +116,18 @@ La recarga permite volver a cargar una aplicación desplegada en Tomcat.
 
 
 ### **Despliegue de una aplicación (Deploy)**
+
+Para realizar esta prueba he utilizado una aplicación web empaquetada en un archivo WAR llamado mi-aplicacion.war, que ya estaba disponible en el directorio de aplicaciones de Tomcat.
+
+```
+  ls -lh /var/lib/tomcat10/webapps/
+```
+<img width="755" height="154" alt="Captura de pantalla 2026-12-29 162559" src="https://github.com/user-attachments/assets/8fdbb43d-2f2f-4fc7-89da-cb1f1335b8e9" />
+
+```
+  ls -lh /var/lib/tomcat10/webapps/*.war
+```
+<img width="917" height="48" alt="Captura de pantalla 2026-12-29 163355" src="https://github.com/user-attachments/assets/ee0813c2-29a9-4699-838a-ac1913a0995a" />
 
 ```
   curl -u admin --upload-file /var/lib/tomcat10/webapps/mi-aplicacion.war "http://localhost:8080/manager/text/deploy?path=/mi-aplicacion&update=true"
