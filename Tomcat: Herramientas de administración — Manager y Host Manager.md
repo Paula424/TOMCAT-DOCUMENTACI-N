@@ -10,7 +10,7 @@ Como el navegador Firefox de la máquina virtual funcionaba muy lento y se me co
 
 ## **Configuración inicial de Tomcat**
 
-### ** Configuración del usuario administrador**
+### **Configuración del usuario administrador**
 
 Primero he accedido al archivo de configuración de usuarios de Tomcat
 
